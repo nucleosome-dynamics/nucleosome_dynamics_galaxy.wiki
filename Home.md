@@ -1,1 +1,1 @@
-Welcome to the nucleosome_dynamics_galaxy wiki!
+## **Welcome to the Nucleosome Dynamics Galaxy wiki!**
