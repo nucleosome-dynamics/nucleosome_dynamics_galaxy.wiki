@@ -16,3 +16,4 @@ If you don't have an account, Log in to Galaxy to be able to access into Workflo
 2. Choose "Nucleosome Dynamics: test data"
 3. Select all the files and add them in to your history as is shown at the following image
 ![Select datasets_2](https://user-images.githubusercontent.com/46711290/56802360-1f025700-6820-11e9-9f0f-642fa8e03fda.png)
+
