@@ -12,3 +12,4 @@ If you don't have an account, Log in to Galaxy to be able to access into Workflo
 
 **SELECT SAMPLE DATA TO TEST**
 1. Click on Shared Data-Data Libraries at the top of the page
+![shared data-cut](https://user-images.githubusercontent.com/46711290/56801929-fe85cd00-681e-11e9-855f-f57aec7ece61.png)
