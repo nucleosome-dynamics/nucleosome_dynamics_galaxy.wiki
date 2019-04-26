@@ -1,5 +1,5 @@
 ## **Upload and validate your files**
-#STEPS
+*STEPS*
 
 1. If you don't have an account, Log in to Galaxy to be able to access into Workflows and save your projects.
 2. Click at GET DATA, at the left side and select "Upload File". That will open the next window:
