@@ -13,6 +13,6 @@ If you don't have an account, Log in to Galaxy to be able to access into Workflo
 **SELECT SAMPLE DATA TO TEST**
 1. Click on Shared Data-Data Libraries at the top of the page
 ![shared data-cut_mouse](https://user-images.githubusercontent.com/46711290/56802523-8f10dd00-6820-11e9-88c9-5eb4d3615bde.png)
-2. Choose "Nucleomose Dynamics: test data"
+2. Choose "Nucleosome Dynamics: test data"
 3. Select all the files and add them in to your history as is shown at the following image
 ![Select datasets_2](https://user-images.githubusercontent.com/46711290/56802360-1f025700-6820-11e9-9f0f-642fa8e03fda.png)
