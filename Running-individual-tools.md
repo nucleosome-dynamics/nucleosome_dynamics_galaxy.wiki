@@ -24,7 +24,16 @@ Your output file is on RData format. Now, you can run any other analyses, like N
 
 ![nucleR](https://user-images.githubusercontent.com/46711290/56883600-73e3de80-6a67-11e9-8045-5a979bd5c447.png)
 
-:information_source: Learn more about each of the arguments for NucleR at the [main repository](https://github.com/nucleosome-dynamics/nucleosome_dynamics#usage_nucleR)
+:information_source: Learn more about each of the arguments for NucleR at the [usage section](https://github.com/nucleosome-dynamics/nucleosome_dynamics#usage_nucleR)
 
-3. After the execution, a GFF named "NR__<yourInput>.gff" will be shown at history. 
+3. After the execution, a GFF named "NR__<yourInput>.gff" will be shown at history. The GFF will be displayed clicking on the *eye icon*.
 
+![nucleR_gff](https://u......)
+
+:information_source: Learn more about each the GFF annotations for NucleR at the [results section] [](https://github.com/nucleosome-dynamics/nucleosome_dynamics#nucleR)
+
+**RUN OTHER ANALYSES TOOLS**
+
+From GF you can run blabla
+* NFR
+*...
