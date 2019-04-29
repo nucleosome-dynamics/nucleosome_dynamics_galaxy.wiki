@@ -8,3 +8,4 @@ You can run all the tools together, including statistical tools. In this case we
 
 2. Select the BAM files to analyze and the parameters for all the tools. When this is done, run the workflow.
 ![run workflow ](https://user-images.githubusercontent.com/46711290/56890127-e1e4d180-6a78-11e9-966d-7690d68f97ca.png)
+3. The outputs of all the tools will be generated at your history. Don't forget to refresh history to see all the data generated.
