@@ -1,4 +1,4 @@
-Once you have all your data at Galaxy, you can run tools, but before running any analyze tool from the Nucleosome Dynamics package you must use readBAM, which will convert your BAM files into RData.
+Once you have all your data at Galaxy, you can run tools, but before running any analysis tool from the Nucleosome Dynamics package you must use readBAM, which will convert your BAM files into RData.
 
 1. Select Nucleosome Dynamics and click on readBAM from the toolbar at the left side.
 ![READBAM SELECTED](https://user-images.githubusercontent.com/46711290/56885757-87924380-6a6d-11e9-981c-95138dce4650.png)
