@@ -11,5 +11,6 @@ Your data is on RData format,now, you can run any other tool. Here there is one 
 
 3. Select NucleR tool from the same place as readBAM.
 4. Select the parameters and execute the tool.
+![nucleR](https://user-images.githubusercontent.com/46711290/56883600-73e3de80-6a67-11e9-8045-5a979bd5c447.png)
 5. The output will be shown at the history.
 
