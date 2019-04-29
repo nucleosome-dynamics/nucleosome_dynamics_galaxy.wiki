@@ -10,7 +10,7 @@ Once you have all your data at Galaxy, you can run tools, but before running any
 Your data is on RData format,now, you can run any other tool. Here there is one example, about how to run nucleR
 
 3. Select NucleR tool from the same place as readBAM.
-4. Select the parameters and execute the tool.
+4. Select the parameters and execute the tool. You can either keep the default parameters, or enter new ones
 ![nucleR](https://user-images.githubusercontent.com/46711290/56883600-73e3de80-6a67-11e9-8045-5a979bd5c447.png)
 5. The output will be shown at the history.
 
