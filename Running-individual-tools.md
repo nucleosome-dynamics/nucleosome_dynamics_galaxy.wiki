@@ -30,7 +30,7 @@ Your output file is on RData format. Now, you can run any other analyses, like N
 
 ![nucleR_eye](https://user-images.githubusercontent.com/46711290/56947499-ac4df000-6b2d-11e9-9f1b-8b8c8686a9a9.png)
 
-:information_source: Learn more about each the GFF annotations for NucleR at the [results section] (https://github.com/nucleosome-dynamics/nucleosome_dynamics#nucleR)
+:information_source: Learn more about each the GFF annotations for NucleR at the [results section](https://github.com/nucleosome-dynamics/nucleosome_dynamics#nucleR)
 
 **RUN OTHER ANALYSES TOOLS**
 
