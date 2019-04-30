@@ -10,7 +10,8 @@ For example, we have run NucleR tool, so now, we want to visualize statistics fo
 3. Select your reference genome. In our Galaxy server, there are 10 reference genomes listed but if your genome is not listed, you can upload one to your history and use it. When all this is done, execute the tool.
 ![nucleR_stats ](https://user-images.githubusercontent.com/46711290/56948305-ffc13d80-6b2f-11e9-9590-c815cbb3f2d7.png)
 
-4. After the execution, a file in CSV format named "NR__stats__<yourInput>.genes.csv"  and another CSV file named "NR__stats__<yourInput>.gw.csv" will be shown at history. These files will be displayed clicking on the *eye icon*.
+4. After the execution, a file in CSV format named "NR__stats__<yourInput>.genes.csv"  and another CSV file named 
+"NR__stats__<yourInput>.gw.csv" will be shown at history. These files will be displayed clicking on the *eye icon*.
 
 :information_source: Learn more about each of the arguments for nucleR Statistics at the [usage section](https://github.com/nucleosome-dynamics/nucleosome_dynamics#usage_nucleR_stats)
 
