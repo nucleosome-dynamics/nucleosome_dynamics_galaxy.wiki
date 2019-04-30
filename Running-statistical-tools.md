@@ -13,6 +13,8 @@ For example, we have run NucleR tool, so now, we want to visualize statistics fo
 4. After the execution, a file in CSV format named "NR__stats__<yourInput>.genes.csv"  and another CSV file named 
 "NR__stats__<yourInput>.gw.csv" will be shown at history. These files will be displayed clicking on the *eye icon*.
 
+![stats nucler](https://user-images.githubusercontent.com/46711290/56948872-bffb5580-6b31-11e9-83cb-81cdd68d90d1.png)
+
 :information_source: Learn more about each of the arguments for nucleR Statistics at the [usage section](https://github.com/nucleosome-dynamics/nucleosome_dynamics#usage_nucleR_stats)
 
 
