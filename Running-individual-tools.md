@@ -28,7 +28,7 @@ Your output file is on RData format. Now, you can run any other analyses, like N
 
 3. After the execution, a GFF named "NR__<yourInput>.gff" will be shown at history. The GFF will be displayed clicking on the *eye icon*.
 
-![nucleR_gff](https://u......)
+![nucleR_eye](https://user-images.githubusercontent.com/46711290/56947499-ac4df000-6b2d-11e9-9f1b-8b8c8686a9a9.png)
 
 :information_source: Learn more about each the GFF annotations for NucleR at the [results section] [](https://github.com/nucleosome-dynamics/nucleosome_dynamics#nucleR)
 
