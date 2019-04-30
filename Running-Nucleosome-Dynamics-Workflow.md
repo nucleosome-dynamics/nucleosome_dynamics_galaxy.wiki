@@ -20,7 +20,9 @@ At step 1 and 2 (readBAM tool), your MNase-seq reads are to be selected. Make su
 
 :information_source: Learn more about each of the arguments for the analyses at the [usage section](https://github.com/nucleosome-dynamics/nucleosome_dynamics#Usage)
 
-3. Along the execution, the outputs of all the analyzes will be progressively added to your history as the step executions are completed. Force "refresh" to update the history items to make sure the outputs are displayed. 
+3. Along the execution, the outputs of all the analyzes will be progressively added to your history as the step executions are completed.
+
+Force "refresh" to update the history items to make sure the outputs are displayed. 
 
 ![refresh history](https://user-images.githubusercontent.com/46711290/56804371-ca61da80-6825-11e9-97d9-10ad5cf912ab.png)
 
