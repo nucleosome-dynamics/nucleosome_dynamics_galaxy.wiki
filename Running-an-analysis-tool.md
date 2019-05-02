@@ -43,7 +43,7 @@ Your output file is on RData format. Now, you can run any other analyses, like N
 
 ![nucleR_eye](https://user-images.githubusercontent.com/46711290/56947499-ac4df000-6b2d-11e9-9f1b-8b8c8686a9a9.png)
 
-<a name="analyses"></a>
+<a name="visualize"></a>
 ### VISUALIZE RESULTS
 
 Nucleosome Dynamics mainly generate sequence annotation files in BIGWIG or GFF3 formats. They both can be downloaded and processed locally. Yet, Galaxy allows to export via URL these files to be shown at some sequence browsers, which are either locally installed in your PC (Integrative Genome Viewer (IGV), Integrated Genome Browser(IGB)), or remotely accessed (UCSC Genome Browser). Galaxy mostly facilitates this installation in one click. The number of available browsers depends on the reference genome of your data. 
