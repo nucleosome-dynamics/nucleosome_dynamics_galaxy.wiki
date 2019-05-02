@@ -1,4 +1,4 @@
-First step is to import the data to be analyzed in the Galaxy Server.
+First step is to import the data to be analysed in the Galaxy Server.
 
 ### LOG IN
 
