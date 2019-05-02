@@ -27,6 +27,8 @@ Force "refresh" to update the history items to make sure the outputs are display
 ![refresh history](https://user-images.githubusercontent.com/46711290/56804371-ca61da80-6825-11e9-97d9-10ad5cf912ab.png)
 
 The list of expected files are:
-![workflow_outs]()
+*nucleR
+   *2: NR__.gff
+![running wf](https://user-images.githubusercontent.com/46711290/57066781-78113580-6ccd-11e9-8a3e-ecbef82763ef.png)
 
 :information_source: Learn more about each of the results at the  [results section](https://github.com/nucleosome-dynamics/nucleosome_dynamics#Results)
