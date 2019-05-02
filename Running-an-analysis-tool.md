@@ -70,7 +70,7 @@ For example, we have run 'nucleR' tool, so now we can visualize the statistics f
 ![nucleR-selected](https://user-images.githubusercontent.com/46711290/56948744-5b3ffb00-6b31-11e9-8926-a8ae63fcdb74.png)
 
 2. Configure tool's parameters:
-* Nucleosome Calls (GFF): select the files that nucleR  GFF you want to analyze, named "NR__<yourInput>.gff".
+* Nucleosome Calls (GFF): select the files that nucleR  GFF you want to analyse, named "NR__<yourInput>.gff".
 * Built-in reference genome: For extracting statistics based on the genes positions, select your reference genome. The  Galaxy server have a list of available reference genomes, but if your genome is not listed, you can upload our own assembly importing to your history the following files:
     * Gene positions for the reference genome (GFF)
     * Size and chromosomes for the reference genome (CHROM_SIZE)
